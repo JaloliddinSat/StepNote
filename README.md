@@ -28,7 +28,7 @@ Students checking their work usually switch to a separate app like ChatGPT, whic
 ## Tech stack
 
 - **App** Swift (iPadOS)
-- **Backend** Firebase, Supabase and Cloudflare Workers in a three-service architecture
+- **Backend** Supabase and Cloudflare Workers in a three-service architecture
 - **Distribution** Published on the App Store with in-app subscriptions
 
 ## About the code
