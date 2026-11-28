@@ -1,4 +1,5 @@
 # StepNote
+(The source code is private. This repo shows what the app does and how it's built.)
 
 **An AI tutoring app for iPad that guides students step by step without giving away the answer.**
 
