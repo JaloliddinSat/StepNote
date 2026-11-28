@@ -5,7 +5,7 @@
 [Download on the App Store](https://apps.apple.com/us/app/stepnote-ai-study-workspace/id6767399609)
 
 <p align="center">
-  <img src="images/image_1.png" width="80%" alt="StepNote main workspace">
+  <img src="images/image_1.png" width="100%" alt="StepNote main workspace">
 </p>
 
 ## Why I built it
